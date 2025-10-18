@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# Environment Variables & API Keys
+.env
+*.env
+.env.local
+
+# Output Folders
+Output/
+output/
+temp_audio.mp4
+*.mp4
+*.mp3
+*.wav
+
+# Generated Documents
+*.docx
+*.md
+!README.md
+*.txt
+!requirements.txt
+
+# macOS
+.DS_Store
+._*
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Whisper Models Cache
+~/.cache/whisper/
+
+# Ollama
+.ollama/
+
+# Logs
+*.log
